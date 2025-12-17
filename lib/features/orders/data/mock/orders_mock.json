@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ORD-104",
+    "customerName": "Alex paul",
+    "pizzaType": "Four Cheese",
+    "status": "preparing"
+  },
+  {
+    "id": "ORD-103",
+    "customerName": "Rahul Sharma",
+    "pizzaType": "Margherita",
+    "status": "preparing"
+  },
+  {
+    "id": "ORD-102",
+    "customerName": "Aisha Khan",
+    "pizzaType": "Pepperoni",
+    "status": "onTheWay"
+  },
+  {
+    "id": "ORD-101",
+    "customerName": "John Doe",
+    "pizzaType": "Veg Supreme",
+    "status": "delivered"
+  }
+]
